@@ -36,7 +36,7 @@ _Note: make sure the event name is in there, it may not copy directly._
 ### Sign in to your server
 1. Drill down on the collection (this tutorial will be using JSON) and click **Sign-in**, this will create a new tab for your request.
 2. Click on **Body** and you should see the following:
-```
+```json
 {
   "credentials": {
      "site": {
@@ -49,7 +49,7 @@ _Note: make sure the event name is in there, it may not copy directly._
 ```
 3. Add your specific site, username and password to the body.\
 _Note: the contentUrl is what you see in the address bar when you go to that site on Server/Online. For example: "My Awesome Site" might be "myawesomesite"._
-```
+```json
 {
   "credentials": {
      "site": {
@@ -62,7 +62,7 @@ _Note: the contentUrl is what you see in the address bar when you go to that sit
 ```
 4. Click **Send**
 5. If everything was successful, below the body you should see a response similar to this:
-```
+```json
 {
     "credentials": {
         "site": {
@@ -80,7 +80,7 @@ _Note: the contentUrl is what you see in the address bar when you go to that sit
 
 ### Create the webhook
 1. Next, in the side panel click on **Create a webhook** then click on **Body** and you should see the following:
-```
+```json
 {
    "webhook": {
       "webhook-source": {
@@ -98,7 +98,7 @@ _Note: the contentUrl is what you see in the address bar when you go to that sit
 ```
 2. First change "webhook-source-event-workbook-created" to be "webhook-source-event-datasource-refresh-succeeded".
 3. Then paste in the url from IFTTT.  Finally, give your webhook a name. Your body should look something like this:
-```
+```json
 {
    "webhook": {
       "webhook-source": {
@@ -115,7 +115,7 @@ _Note: the contentUrl is what you see in the address bar when you go to that sit
 }
 ```
 4. Click **Send**. If it was successful you should receive a response like this:
-```
+```json
 {
     "webhook": {
         "webhook-source": {
