@@ -31,7 +31,7 @@ open /Applications/Tableau\ Desktop\ <version>.app --args --remote-debugging-por
 ```
 
 ### Test your extension
-1. Download and open [DateRange.twbx](https://keshiarose.github.io/Hackathon-Projects/DateRange/DateRange.twbx) in the Desktop instance you just opened with the debugger. (File > Open, not just double click)
+1. Download and open [DateRange.twbx](https://tableau.github.io/datadev-hackathon/Extensions/DateRange/DateRange.twbx) in the Desktop instance you just opened with the debugger. (File > Open, not just double click)
 2. Drag and drop a new **Extension** object (bottom left pane) to the bottom of your dashboard.
 3. Allow the extension to run.
 4. Confirm that you see "This is an extension!".
