@@ -99,7 +99,7 @@ function refreshAllDataSources() {
     }); 
 } 
 ```
-5. Next, we need to get the data sources we want to refresh using getDataSourcesAsync(). We want to add all the different promises to an array. Then, we need to initialize this array first _dataSourceFetchPromises_ and after push the data sources 
+5. Next, we need to get the data sources we want to refresh using getDataSourcesAsync(). This function is returning [promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise). We want then to add all the different promises to an array. But first, we need to initialize this array first _dataSourceFetchPromises_ and after push the promises.
 ```javascript
 let dataSourceFetchPromises = []; 
 dashboard.worksheets.forEach(function (worksheet) { 
