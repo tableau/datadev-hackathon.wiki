@@ -79,7 +79,6 @@ function refreshAllDataSources () {
 ```
 Note: _this is the function that we linked the button to earlier 4._ Then from there, we can now iterate throw the worksheets on the dashboard to get the data sources.  
 ```javascript
-let dataSourceFetchPromises = []; 
 dashboard.worksheets.forEach(function (worksheet) {                  
 
 }); 
@@ -92,14 +91,13 @@ tableau.extensions.initializeAsync().then(() => {
 }); 
 
 function refreshAllDataSources() { 
-    let dataSourceFetchPromises = []; 
     let dashboard = tableau.extensions.dashboardContent.dashboard; 
     dashboard.worksheets.forEach(function (worksheet) { 
            
     }); 
 } 
 ```
-4. Next, we need to get the data sources we want to refresh using getDataSourcesAsync(). We want to add all the different data sources to an array. Then, we need to initialize this array first and after push the data sources 
+4. Next, we need to get the data sources we want to refresh using getDataSourcesAsync(). We want to add all the different data sources to an array. Then, we need to initialize this array first _dataSourceFetchPromises_ and after push the data sources 
 ```javascript
 let dataSourceFetchPromises = []; 
 dashboard.worksheets.forEach(function (worksheet) { 
