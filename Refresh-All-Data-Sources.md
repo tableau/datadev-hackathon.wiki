@@ -6,34 +6,38 @@ This mini project will show you how to set up an extension that will let an end 
 
 ### Set up your environment
 In this mini project, we will be utilizing Glitch as our text editor and hosting service.
-
 1. Create your own copy of the starter project by [remixing it](https://glitch.com/edit/#!/remix/datadev-refresh-data-source). 
-1. To keep your project and make all your projects easy to find later click **Sign In** to create an account.
-1. Click on the **Show live** link at the top to go to your project page.
-1. Copy the URL on that page, it should look something like: `https://three-lamb.glitch.me/`.
-1. Close the live preview page and go back to the editor. Click on MyAwesomeExtension.trex to open it. Change YOUR URL HERE to the URL you copied in the last step.
-1. Download the MyAwesomeExtension.trex file by editing and pasting the below link into your browser window. `<YOUR URL HERE>/MyAwesomeExtension.trex`. The file should download into your downloads folder.
+2. To keep your project and make all your projects easy to find later click **Sign In** to create an account.
+3. Click on the **Show live** link at the top to go to your project page.
+4. Copy the URL on that page, it should look something like: `https://three-lamb.glitch.me/`.
+5. Close the live preview page and go back to the editor. Click on MyAwesomeExtension.trex to open it. Change `YOUR URL HERE` to the URL you copied in the last step.
+6. Download the MyAwesomeExtension.trex file by editing and pasting the below link into your browser window.
+`<YOUR URL HERE>/MyAwesomeExtension.trex`. The file should download into your downloads folder.
 
 ### Start Desktop in debug mode
-#### Windows
+###### Windows
 1. Exit Tableau if it is already running on your computer.
-1. Open a Command Prompt window.
-1. Start Tableau using the following command. Replace with the version of Tableau you are using (for example, Tableau 2019.1).
-`"C:\Program Files\Tableau\Tableau <version>\bin\tableau.exe" --remote-debugging-port=8696`
+2. Open a Command Prompt window.
+3. Start Tableau using the following command. Replace <version> with the version of Tableau you are using (for example, Tableau 2019.1).
+```batch
+"C:\Program Files\Tableau\Tableau <version>\bin\tableau.exe" --remote-debugging-port=8696
+```
 
-#### Mac
+###### Mac
 1. Open a Terminal window.
-1. Start Tableau using the following command. Replace with the version of Tableau you are using (for example,2019.1.app).
-open `/Applications/Tableau\ Desktop\ <version>.app --args --remote-debugging-port=8696`
+2. Start Tableau using the following command. Replace <version> with the version of Tableau you are using (for example,2019.1.app).
+```batch
+open /Applications/Tableau\ Desktop\ <version>.app --args --remote-debugging-port=8696
+```
 
 ### Test your extension
 1. Download the sample [Orders data set](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Orders.xlsx)
 and [Refresh.twb](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Refresh.twb). Open the workbook in the Desktop instance you just opened with the debugger. (File > Open, not just double click)
-1. Drag and drop a new **Extension** object (bottom left pane) to the bottom of your dashboard.
-1. Allow the extension to run.
-1. Confirm that you see "This is an extension!".
-1. Go back to Glitch and change "This is an extension!" to a different phrase.
-1. Reload your extension and make sure you see your phrase in Tableau.
+2. Drag and drop a new **Extension** object (bottom left pane) to the bottom of your dashboard.
+3. Allow the extension to run.
+4. Confirm that you see "This is an extension!".
+5. Go back to Glitch and change "This is an extension!" to a different phrase.
+6. Reload your extension and make sure you see your phrase in Tableau.
 
 ### Start coding!
 1. In Glitch, go to your index.html file and before the `</head>` line, add a line to reference the Tableau Extensions API library:
@@ -42,11 +46,10 @@ and [Refresh.twb](https://tableau.github.io/datadev-hackathon/Extensions/Refresh
 ```
 2. Next, go to the script.js file (which is already referenced in index.html) and add the following to initialize your extension:
 ```javascript
-tableau.extensions.initializeAsynch().then(() => {`
-`console.log('I have been initialized!!')`
-`});
+tableau.extensions.initializeAsynch().then(() => {
+  console.log('I have been initialized!!')
+});
 ```
-
 ### Wait! Let's use the debugger
 1. In your browser, go to the [debugging homepage](http://localhost:8696) (`http://localhost:8696`).\
 _If you are using Desktop 2018.3 or lower please follow the instructions [here](https://tableau.github.io/extensions-api/docs/trex_debugging.html#download-the-chromium-browser) to download the Chromium browser for debugging._
