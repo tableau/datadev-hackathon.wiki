@@ -132,7 +132,11 @@ Promise.all(dataSourceFetchPromises).then(function (fetchResults) {
 }); 
 ```
 9. Now our code needs to keep track of our progress. If two worksheets are connected to the same data source, we want this data source to be refreshed only once. For that, we need first to initialize a new object. 
-`let dashboardDataSources = {};`.
+```javascript
+            const dashboard = tableau.extensions.dashboardContent.dashboard; 
+            let dataSourceFetchPromises = []; 
+            let dashboardDataSources = {};
+``
   
 This new object is going to store all the data sources that we are refreshing. We also need to add an if statement to be sure we are not refreshing a data source multiple times. 
 
