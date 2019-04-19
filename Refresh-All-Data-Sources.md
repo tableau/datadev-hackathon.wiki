@@ -31,8 +31,8 @@ open /Applications/Tableau\ Desktop\ <version>.app --args --remote-debugging-por
 ```
 
 ### Test your extension
-1. Download the sample [Orders data set](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Orders.xlsx)
-and [Refresh.twb](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Refresh.twb). Open the workbook in the Desktop instance you just opened with the debugger. (File > Open, not just double click)
+1. Download the samples[Orders data set](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Orders.xlsx),[data set](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Orders.xlsx)
+and [RefreshAll.twb](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Refresh.twb). Open the workbook in the Desktop instance you just opened with the debugger. (File > Open, not just double click)
 2. Drag and drop a new **Extension** object (bottom left pane) to the bottom of your dashboard.
 3. Allow the extension to run.
 4. Confirm that you see "This is an extension!".
@@ -97,7 +97,7 @@ function refreshAllDataSources() {
     }); 
 } 
 ```
-4. Next, we need to get the data sources we want to refresh using getDataSourcesAsync(). We want to add all the different data sources to an array. Then, we need to initialize this array first _dataSourceFetchPromises_ and after push the data sources 
+4. Next, we need to get the data sources we want to refresh using getDataSourcesAsync(). We want to add all the different promises to an array. Then, we need to initialize this array first _dataSourceFetchPromises_ and after push the data sources 
 ```javascript
 let dataSourceFetchPromises = []; 
 dashboard.worksheets.forEach(function (worksheet) { 
@@ -111,15 +111,14 @@ tableau.extensions.initializeAsync().then(() => {
 }); 
 
 function refreshAllDataSources () { 
-    let dataSourceFetchPromises = []; 
     let dashboard = tableau.extensions.dashboardContent.dashboard; 
-
+    let dataSourceFetchPromises = []; 
     dashboard.worksheets.forEach(function (worksheet) { 
            dataSourceFetchPromises.push(worksheet.getDataSourcesAsync()); 
     }); 
 } 
 ```
-6. [getDataSourcesAsync()](https://tableau.github.io/extensions-api/docs/interfaces/worksheet.html#getdatasourcesasync). is an asynchronous function which means code that is written right after will not wait for the data to return. To make sure we are waiting until the call is finished before moving on, we need to wrap up dataSourceFetchPromises inside of promise.all(). And for the next piece of code, we will add it inside of the `then()` method. To get a much better explanation of asynchronous calls and promises check out  [one](https://getstream.io/blog/javascript-promises-and-why-async-await-wins-the-battle/), [of](https://eloquentjavascript.net/11_async.html) [these](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then), of these.  
+6. [getDataSourcesAsync()](https://tableau.github.io/extensions-api/docs/interfaces/worksheet.html#getdatasourcesasync). is an asynchronous function which means code that is written right after will not wait for the data to return. To make sure we are waiting until the call is finished before moving on, we need to wrap up dataSourceFetchPromises inside of promise.all(). And for the next piece of code, we will add it inside of the `then()` method. To get a much better explanation of asynchronous calls and promises check out  [one](https://getstream.io/blog/javascript-promises-and-why-async-await-wins-the-battle/), [of](https://eloquentjavascript.net/11_async.html) [these](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then).  
 7. Now that we have the data sources in our array, we can iterate through them and run refreshAsync() on it! Add the following after you get the data source:  
 ```javascript
 Promise.all(dataSourceFetchPromises).then(function (fetchResults) { 
@@ -141,10 +140,10 @@ tableau.extensions.initializeAsync().then(() => {
   console.log('I have been initialized!!') 
 }); 
 
-function refreshAllDataSources() { 
-            let dataSourceFetchPromises = []; 
-            let dashboardDataSources = {}; 
+function refreshAllDataSources() {  
             const dashboard = tableau.extensions.dashboardContent.dashboard; 
+            let dataSourceFetchPromises = []; 
+            let dashboardDataSources = {};
             dashboard.worksheets.forEach(function (worksheet) { 
                 dataSourceFetchPromises.push(worksheet.getDataSourcesAsync()); 
             }); 
