@@ -70,10 +70,10 @@ tableau.extensions.initializeAsync().then(() => {
 Our goal in this section will be to refresh a data source when a button is clicked.
 1. Before we begin, familiarize yourself with the [Extensions API Reference](https://tableau.github.io/extensions-api/docs/index.html). We will be calling [refreshAsync()](https://tableau.github.io/extensions-api/docs/interfaces/datasource.html#refreshasync) on a data source.
 2. In your index.html file between the `<body>` tags, remove "This is an extension!" and add a [button](https://www.w3schools.com/tags/tag_button.asp) with an onClick event like this: `<button type="button" onclick="refresh()">Refresh</button>`. We'll create the `refresh()` function in our script.js file later.
-3. RefreshAsync() is a method that runs on a data source but first to get a data source we must get a worksheet. In order to get a worksheet, first, we have to get the dashboard. Add a new custom function after initialization with the following line to grab the dashboard:
+3. RefreshAsync() is a [method](https://tableau.github.io/extensions-api/docs/index.html) that runs on a data source but first to get a data source we must get a worksheet. In order to get a worksheet, first, we have to get the dashboard. Add a new custom function after initialization with the following line to grab the dashboard:
 ```javascript
 function refresh() {
-    [let dashboard = tableau.extensions.dashboardContent.dashboard;](https://tableau.github.io/extensions-api/docs/index.html)
+    let dashboard = tableau.extensions.dashboardContent.dashboard;
 }
 ```
 _Note: this is the function that we linked the button to earlier_
