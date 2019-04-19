@@ -71,10 +71,10 @@ Our goal in this section will be to refresh all data sources when a button is cl
 
 1. Before we begin, familiarize yourself with the [Extensions API Reference](https://tableau.github.io/extensions-api/docs/index.html). We will be calling [refreshAsync()](https://tableau.github.io/extensions-api/docs/interfaces/datasource.html#refreshasync) on a data source.
 2. In your index.html file between the `<body>` tags, remove "This is an extension!" and add a [button](https://www.w3schools.com/tags/tag_button.asp) with an onClick event like this: `<button type="button" onclick="refresh()">Refresh</button>`. We'll create the `refresh()` function in our script.js file later.
-3. RefreshAsync() is a method that runs on a data source but first, to get data sources we must get a worksheet. In order to get the worksheets, first, we have to get the dashboard. Add a new custom function after initialization with the following line to grab the dashboard: 
+3. RefreshAsync() is a [method](https://tableau.github.io/extensions-api/docs/index.html) that runs on a data source but first, to get data sources we must get a worksheet. In order to get the worksheets, first, we have to get the dashboard. Add a new custom function after initialization with the following line to grab the dashboard: 
 ```javascript
 function refreshAllDataSources () { 
-    [`let dashboard = tableau.extensions.dashboardContent.dashboard;`](https://tableau.github.io/extensions-api/docs/index.html) 
+    let dashboard = tableau.extensions.dashboardContent.dashboard; 
 } 
 ```
 Note: _this is the function that we linked the button to earlier 2._ Then from there, we can now iterate throw the worksheets on the dashboard to get the data sources.  
