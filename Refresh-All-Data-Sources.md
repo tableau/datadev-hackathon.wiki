@@ -31,8 +31,8 @@ open /Applications/Tableau\ Desktop\ <version>.app --args --remote-debugging-por
 ```
 
 ### Test your extension
-1. Download the samples[Orders data set](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Orders.xlsx),[data set](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Orders.xlsx)
-and [RefreshAll.twb](https://tableau.github.io/datadev-hackathon/Extensions/Refresh/Refresh.twb). Open the workbook in the Desktop instance you just opened with the debugger. (File > Open, not just double click)
+1. Download the sample [Orders data set](https://tableau.github.io/datadev-hackathon/Extensions/UpdateAll/Orders.xlsx),[People data set](https://tableau.github.io/datadev-hackathon/Extensions/UpdateAll/people.xlsx)
+and [RefreshAll.twb](https://tableau.github.io/datadev-hackathon/Extensions/UpdateAll/RefreshAll.twb). Open the workbook in the Desktop instance you just opened with the debugger. (File > Open, not just double click)
 2. Drag and drop a new **Extension** object (bottom left pane) to the bottom of your dashboard.
 3. Allow the extension to run.
 4. Confirm that you see "This is an extension!".
