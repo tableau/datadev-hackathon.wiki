@@ -84,7 +84,7 @@ dashboard.worksheets.forEach(function (worksheet) {
 }); 
 ``` 
 
-Note: _Try console logging **dashboard** and **worksheet** to see their structure. 5._ At this point your script.js file should look something like this: 
+Note: _Try console logging **dashboard** to see its structure. 5._ At this point your script.js file should look something like this: 
 ```javascript
 tableau.extensions.initializeAsync().then(() => { 
   console.log('I have been initialized!!') 
