@@ -73,7 +73,7 @@ Our goal in this section will be to refresh a data source when a button is click
 3. RefreshAsync() is a method that runs on a data source but first to get a data source we must get a worksheet. In order to get a worksheet, first, we have to get the dashboard. Add a new custom function after initialization with the following line to grab the dashboard:
 ```javascript
 function refresh() {
-    [`let dashboard = tableau.extensions.dashboardContent.dashboard;`](https://tableau.github.io/extensions-api/docs/index.html)
+    [let dashboard = tableau.extensions.dashboardContent.dashboard;](https://tableau.github.io/extensions-api/docs/index.html)
 }
 ```
 _Note: this is the function that we linked the button to earlier_
