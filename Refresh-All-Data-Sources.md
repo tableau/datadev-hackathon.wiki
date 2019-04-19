@@ -136,7 +136,7 @@ Promise.all(dataSourceFetchPromises).then(function (fetchResults) {
             const dashboard = tableau.extensions.dashboardContent.dashboard; 
             let dataSourceFetchPromises = []; 
             let dashboardDataSources = {};
-``
+```
   
 This new object is going to store all the data sources that we are refreshing. We also need to add an if statement to be sure we are not refreshing a data source multiple times. 
 
