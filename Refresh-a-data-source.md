@@ -42,7 +42,7 @@ and [Refresh.twb](https://tableau.github.io/datadev-hackathon/Extensions/Refresh
 ### Start coding!
 1. In Glitch, go to your index.html file and before the `</head>` line, add a line to reference the Tableau Extensions API library:
 ```html
-<script src="https://cdn.jsdelivr.net/gh/tableau/extensions-api/lib/tableau-extensions-1.latest.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/tableau/extensions-api/lib/tableau.extensions.1.latest.js"></script>
 ```
 2. Next, go to the script.js file (which is already referenced in index.html) and add the following to initialize your extension:
 ```javascript
