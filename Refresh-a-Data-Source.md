@@ -2,7 +2,7 @@ API: Extensions API\
 Difficulty: ⚫⚫⚪⚪\
 Requirements: Text editor, Web hosting or local web server
 
-This mini project will show you how to set up an extension that will let an end user refresh a data source used in a dashboard at the same time. Extensions are a way to embed web applications into Tableau dashboards that allow you to extend the features or Tableau and integrate with other applications.
+This mini project will show you how to set up an extension that will let an end user refresh a data source. Extensions are a way to embed web applications into Tableau dashboards that allow you to extend the features or Tableau and integrate with other applications.
 
 ### Set up your environment
 In this mini project, we will be utilizing Glitch as our text editor and hosting service.
