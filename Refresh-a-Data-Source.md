@@ -8,7 +8,7 @@ This mini project will show you how to set up an extension that will let an end 
 In this mini project, we will be utilizing Glitch as our text editor and hosting service.
 1. Create your own copy of the starter project by [remixing it](https://glitch.com/edit/#!/remix/datadev-refresh-data-source). 
 2. To keep your project and make all your projects easy to find later click **Sign In** to create an account.
-3. Click on the **Show live** link at the top to go to your project page.
+3. Click on the **Show** link at the top then click **In New Window** to go to your project page.
 4. Copy the URL on that page, it should look something like: `https://three-lamb.glitch.me/`.
 5. Close the live preview page and go back to the editor. Click on MyAwesomeExtension.trex to open it. Change `YOUR URL HERE` to the URL you copied in the last step.
 6. Download the MyAwesomeExtension.trex file by editing and pasting the below link into your browser window.
