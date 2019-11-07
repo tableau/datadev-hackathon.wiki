@@ -2,11 +2,11 @@ API: Webhooks\
 Difficulty: ⚫⚪⚪⚪\
 Requirements: [IFTTT Account (Free)](https://ifttt.com), [Postman](https://www.getpostman.com/), Mobile phone
 
-This mini project will show you how to set up a webhook that triggers when an extract refresh succeeds and sends you a text. Webhooks are a way for services to be notified of events that happen in Tableau Server/Online. This example will show you the basics of getting a simple integration set up.
+This mini-project will show you how to set up a webhook that triggers when an extract refresh succeeds and sends you a text. Webhooks are a way for services to be notified of events that happen in Tableau Server/Online. This example will show you the basics of getting a simple integration set up.
 
 ### Set up the receiving service
 1. If you do not already have an IFTTT account you can sign up for one [here](https://ifttt.com).
-2. Once logged in, go to **My Applets** and create a new applet.
+2. Once logged in, click on your profile in the top right corner and select **Create** to create a new applet.
 3. Select **this**, then search for "webhooks" and select it.
 4. Choose the trigger of **Receive a web request**.
 5. Give your event a name (remember this for later) and click **Create trigger**.
@@ -16,13 +16,12 @@ This mini project will show you how to set up a webhook that triggers when an ex
 9. Click Finish.
 
 ### Test the IFTTT setup
-1. Go to your **MY Applets** page and click on the **Services** tab
+1. Click on your profile and go to **My Services**.
 2. Click on **Webhooks**.
-3. Click on **Settings**.
-4. Find the URL on the page and go there. It should look something like `https://maker.ifttt.com/use/<key>`.
-5. Under "Make a POST or GET web request to:" edit the {event} to what you named your event above.
-6. Click **Test It** and you should get a text!
-7. Copy down the full URL you see under "Make a POST or GET web request to:" as we will need this to set up our webhook. It should look something like this: `https://maker.ifttt.com/trigger/ExtractSendText/with/key/makF46ZIbtPbEv3CJTal_t`\
+3. Click on **Documentation**.
+4. Under "Make a POST or GET web request to:" edit the {event} to what you named your event above.
+5. Click **Test It** and you should get a text!
+6. Copy down the full URL you see under "Make a POST or GET web request to:" as we will need this to set up our webhook. It should look something like this: `https://maker.ifttt.com/trigger/ExtractSendText/with/key/makF46ZIbtPbEv3CJTal_t`\
 _Note: make sure the event name is in there, it may not copy directly._
 
 ### Set up the Postman collection
