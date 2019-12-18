@@ -2,9 +2,9 @@ Welcome to the #DataDev Hackathon Guide, a place to find tools to help you get s
 
 
 ### [Refresh All Data Sources](https://github.com/tableau/datadev-hackathon/wiki/Refresh-All-Data-Sources)
-API: Extensions API\
-Difficulty: ⚫⚫⚪⚪\
-Requirements: Text editor, Web hosting or local web server
+**API**: Extensions API\
+**Difficulty**: ⚫⚫⚪⚪\
+**Requirements**: Text editor, Web hosting or local web server
 
 ### [Send a notification when a workbook is created](https://github.com/tableau/datadev-hackathon/wiki/Send-a-notification-when-a-workbook-is-created)
 **API**: Webhooks \| REST API\
@@ -12,6 +12,6 @@ Requirements: Text editor, Web hosting or local web server
 **Requirements**: [IFTTT Account (Free)](https://ifttt.com), [Postman (Free)](https://www.getpostman.com/), [Tableau Server/Online](https://developer.tableau.com), Mobile phone (Android/iOS)
 
 ### [Update a date filter to a specific range](https://github.com/tableau/datadev-hackathon/wiki/Update-a-date-filter-to-a-specific-range)
-API: Extensions API\
-Difficulty: ⚫⚫⚪⚪\
-Requirements: Text editor, Web hosting or local web server
+**API**: Extensions API\
+**Difficulty**: ⚫⚫⚪⚪\
+**Requirements**: Text editor, Web hosting or local web server
