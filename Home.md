@@ -6,10 +6,10 @@ API: Extensions API\
 Difficulty: ⚫⚫⚪⚪\
 Requirements: Text editor, Web hosting or local web server
 
-### [Text me when an extract refresh succeeds](https://github.com/tableau/datadev-hackathon/wiki/Text-me-when-an-extract-refresh-succeeds)
-API: Webhooks\
-Difficulty: ⚫⚪⚪⚪\
-Requirements: [IFTTT Account (Free)](https://ifttt.com), [Postman](https://www.getpostman.com/), Mobile phone
+### [Send a notification when a workbook is created](https://github.com/tableau/datadev-hackathon/wiki/Send-a-notification-when-a-workbook-is-created)
+**API**: Webhooks \| REST API\
+**Difficulty**: ⚫⚪⚪⚪\
+**Requirements**: [IFTTT Account (Free)](https://ifttt.com), [Postman (Free)](https://www.getpostman.com/), [Tableau Server/Online](https://developer.tableau.com), Mobile phone (Android/iOS)
 
 ### [Update a date filter to a specific range](https://github.com/tableau/datadev-hackathon/wiki/Update-a-date-filter-to-a-specific-range)
 API: Extensions API\
