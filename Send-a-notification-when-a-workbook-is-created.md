@@ -10,7 +10,7 @@ First, we need to set up the notification service to be activated based on recei
 2. Once logged in, click on your profile in the top right corner and select **Create** to create a new applet.
 3. Select **this**, then search for and select **Webhooks**.
 4. Choose the trigger of **Receive a web request**.
-5. Give your event a name, like `workbook_created` (remember this for later) and click **Create trigger**.
+5. Give your event a name, like `WorkbookCreated` (remember this for later) and click **Create trigger**.
 6. Select **that**, then search and select **Notifications**.
 7. Choose the action **Send a rich notification from the IFTTT app**. 
 8. Edit the title and message that is being sent, they will be generic for now and click **Create action**. You can add links and images later.
@@ -22,9 +22,9 @@ Let's make sure that we did it right.
 1. Click on your profile and go to **My Services**.
 2. Click on **Webhooks**.
 3. Click on **Documentation**.
-4. Under "Make a POST or GET web request to:" edit the {event} to what you named your event above. (ex: `workbook_created`)
+4. Under "Make a POST or GET web request to:" edit the {event} to what you named your event above. (ex: `WorkbookCreated`)
 5. Click **Test It** and you should get a notification!
-6. Copy down the full URL you see under "Make a POST or GET web request to:" as we will need this to set up our webhook in Tableau Server. It should look something like this: `https://maker.ifttt.com/trigger/workbook_created/with/key/makF46ZIbtPbEv3CJTal_t`\
+6. Copy down the full URL you see under "Make a POST or GET web request to:" as we will need this to set up our webhook in Tableau Server. It should look something like this: `https://maker.ifttt.com/trigger/WorkbookCreated/with/key/makF46ZIbtPbEv3CJTal_t`\
 _Note: make sure the event name is in there, it may not copy directly._
 
 ### Set up the Postman collection
@@ -110,7 +110,7 @@ Link to the IFTTT applet from Tableau Server.
 Variable | Current Value
 --- | ---
 webhook-source-api-event-name | `webhook-source-event-workbook-created`
-webhook-url | `https://maker.ifttt.com/trigger/workbook_created/with/key/makF46ZIbtPbEv3CJTal_t`
+webhook-url | `https://maker.ifttt.com/trigger/WorkbookCreated/with/key/makF46ZIbtPbEv3CJTal_t`
 webhook-name | `my_first_webhook`
 
 _Note: you can see a list of the available webhook events in the [documentation](https://github.com/tableau/webhooks-docs#events). The URL is the one that you noted from IFTTT earlier and you can choose any name you like._
@@ -143,7 +143,7 @@ _Note: you can see a list of the available webhook events in the [documentation]
         "webhook-destination": {
             "webhook-destination-http": {
                 "method": "POST",
-                "url": "https://maker.ifttt.com/trigger/workbook_created/with/key/makF46ZIbtPbEv3CJTal_t"
+                "url": "https://maker.ifttt.com/trigger/WorkbookCreated/with/key/makF46ZIbtPbEv3CJTal_t"
             }
         },
         "owner": {
