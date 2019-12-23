@@ -181,3 +181,5 @@ Now let's see it from actual workbook creation.
 Now that you know the basics of webhooks, try implementing the following bonus challenges.
 1. Change the output method to send an email.
 2. Create a different webhook for data sources being refreshed successfully.
+
+If you would like to check out how to customize the message being sent, check out this [sample](https://glitch.com/edit/#!/datadev-rich-notifications)!
