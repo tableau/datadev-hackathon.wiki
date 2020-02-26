@@ -15,3 +15,9 @@ Welcome to the #DataDev Hackathon Guide, a place to find tools to help you get s
 **API**: Extensions API\
 **Difficulty**: ⚫⚫⚪⚪\
 **Requirements**: Text editor, Web hosting or local web server
+
+### [Send a Slack notification when a workbook is updated](https://github.com/tableau/datadev-hackathon/wiki/Send-a-Slack-notification-when-a-workbook-is-updated)
+**API**: Webhooks \| REST API\
+**Difficulty**: ⚫⚫⚪⚪\
+**Requirements**: [Postman (Free)](https://www.getpostman.com/), [Free Developer Site](https://developer.tableau.com), [Glitch Account (free)](https://glitch.com/)
+
