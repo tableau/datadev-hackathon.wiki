@@ -176,3 +176,6 @@ Now let's see it from actual workbook update.
 1. Using the Web Edit on Tableau Online, edit an existing work and save it.
 _Note: No need to change anything on the workbook, save is going to trigger the Webhooks_
 2. If you did everything correctly you should receive a Slack message! Congratulations! 
+
+
+<img src="https://devplat-hit-counter.glitch.me/counter.png?fallback=slack_workbook_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
