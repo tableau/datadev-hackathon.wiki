@@ -183,3 +183,6 @@ Now that you know the basics of webhooks, try implementing the following bonus c
 2. Create a different webhook for data sources being refreshed successfully.
 
 If you would like to check out how to customize the message being sent, check out this [sample](https://glitch.com/edit/#!/datadev-rich-notifications)!
+
+
+<img src="https://devplat-hit-counter.glitch.me/counter.png?fallback=notify_workbook_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
