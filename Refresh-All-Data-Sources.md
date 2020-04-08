@@ -172,3 +172,8 @@ function refreshAllDataSources() {
 Now that you know the basics of refreshing data sources, try implementing the following bonus challenges. 
 1. Add separate unique buttons to refresh each data source found.  
 2. Refresh the data source every 30 seconds, or allow for the user to set an interval. 
+
+
+
+
+<img src="https://devplat-hit-counter.glitch.me/counter.png?fallback=refresh_all_data_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
