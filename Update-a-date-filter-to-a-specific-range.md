@@ -52,7 +52,7 @@ tableau.extensions.initializeAsynch().then(() => {
 
 ### Wait! Let's use the debugger
 1. In your browser, go to the [debugging homepage](http://localhost:8696) (`http://localhost:8696`).\
-_If you are using Desktop 2018.3 or lower please follow the instructions [here](https://tableau.github.io/extensions-api/docs/trex_debugging.html#download-the-chromium-browser) to download the Chromium browser for debugging._
+_**Note:** This will not work if you are using **Chrome version 80** or higher. It will also not work if you are on Tableau Desktop 2018.3 or lower. If either of these is the case, please follow the instructions [here](https://tableau.github.io/extensions-api/docs/trex_debugging.html#download-the-chromium-browser) to download the Chromium browser for debugging._
 2. Click on your extension in the browser (should be named "My Awesome Extension").
 3. If it's not already selected, click the **Console** tab at the top to open the console.
 4. Notice we're getting an error saying `Uncaught TypeError: tableau.extensions.initializeAsynch is not a function at script.js:1`. Looks like there is a typo in our call to initialize. Remove the 'h' from the end of the function call initializeAsynch -> initializeAsync in script.js.
