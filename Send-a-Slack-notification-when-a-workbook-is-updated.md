@@ -178,4 +178,4 @@ _Note: No need to change anything on the workbook, save is going to trigger the 
 2. If you did everything correctly you should receive a Slack message! Congratulations! 
 
 
-<img src="https://devplat-hit-counter.glitch.me/counter.png?fallback=slack_workbook_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
+![](https://devplat-hit-counter.herokuapp.com/counter.png?flag=slack_workbook_mini)
