@@ -21,3 +21,4 @@ Welcome to the #DataDev Hackathon Guide, a place to find tools to help you get s
 **Difficulty**: ⚫⚫⚪⚪\
 **Requirements**: [Postman (Free)](https://www.getpostman.com/), [Free Developer Site](https://developer.tableau.com), [Glitch Account (Free)](https://glitch.com/)
 
+![](https://devplat-hit-counter.herokuapp.com/counter.png?flag=mini_project_home)
