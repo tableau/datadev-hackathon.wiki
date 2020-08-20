@@ -185,4 +185,4 @@ Now that you know the basics of webhooks, try implementing the following bonus c
 If you would like to check out how to customize the message being sent, check out this [sample](https://glitch.com/edit/#!/datadev-rich-notifications)!
 
 
-<img src="https://devplat-hit-counter.glitch.me/counter.png?fallback=notify_workbook_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
+<img src="https://devplat-hit-counter.herokuapp.com/counter.png?flag=notify_workbook_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
