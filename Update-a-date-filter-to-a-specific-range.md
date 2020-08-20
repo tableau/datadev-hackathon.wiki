@@ -140,4 +140,4 @@ Now that you know the basics of updating date range filters, try implementing th
 3. Add buttons that set the date to specific ranges, like YTD, last week etc.
 4. Use two parameters for the range.
 
-<img src="https://devplat-hit-counter.glitch.me/counter.png?fallback=date_filter_range_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
+![](https://devplat-hit-counter.herokuapp.com/counter.png?flag=date_filter_range_mini)
