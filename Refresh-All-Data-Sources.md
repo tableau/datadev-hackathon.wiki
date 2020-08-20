@@ -176,4 +176,4 @@ Now that you know the basics of refreshing data sources, try implementing the fo
 
 
 
-<img src="https://devplat-hit-counter.glitch.me/counter.png?fallback=refresh_all_data_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
+<img src="https://devplat-hit-counter.herokuapp.com/counter.png?flag=refresh_all_data_mini" alt="" style="display:none;visibility:hidden;" aria-hidden="true">
