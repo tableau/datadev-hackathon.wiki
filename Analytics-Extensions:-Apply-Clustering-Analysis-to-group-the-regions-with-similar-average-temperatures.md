@@ -46,12 +46,22 @@ Now that we have set up our Tableau Online Site to use the TabPy Server that we 
       Home > New > Workbook
       Explore > New > Workbook
    c. Select the tab "Files"
-3. In this new workbook, create a new [Calculated Field](https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_create.htm)
-4. Use the function [**SCRIPT_INT**](https://help.tableau.com/current/pro/desktop/en-us/r_connection_manage.htm#script-functions-for-expressions)
+3. Create a map of all regions in France. Drag and drop the field "Regions" to Detail on the worksheet.
+4. In this new workbook, create a new [Calculated Field](https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_create.htm)
+5. Use the function [**SCRIPT_INT**](https://help.tableau.com/current/pro/desktop/en-us/r_connection_manage.htm#script-functions-for-expressions)
 
-_Tableau can pass code to TabPy through four different functions: SCRIPT_INT, SCRIPT_REAL, SCRIPT_STR and SCRIPT_BOOL to accommodate the different return types._
+   _Tableau can pass code to TabPy through four different functions: SCRIPT_INT, SCRIPT_REAL, SCRIPT_STR and SCRIPT_BOOL to accommodate the different return types._
 
-5. We are now going to apply the [Affinity Propagation clustering algorithm](https://scikit-learn.org/stable/modules/clustering.html#affinity-propagation) to cluster the regions based on similarity temperature for months of the year.
+6. We are now going to apply the [Affinity Propagation clustering algorithm](https://scikit-learn.org/stable/modules/clustering.html#affinity-propagation) to cluster the regions based on similarity temperature for months of the year.
+7. Add the cluster as color on the map: Drag and drop the calculated field that you created at the previous step on colors. You may not see any change in the map as all regions are grouped together which is a surprise.
+
+Add Image
+
+8. Edit the way that your calculation is computed. Click on your calculated field that is on Colors, and select "Compute Using", and "Regions". SCRIPT_X is a table calculation and as the result, you need to adjust the dimensions. You can learn more about table calculation dimensions [here](https://www.tableau.com/about/blog/2018/8/working-external-services-tableau-tabpy-r-matlab-93351).
+
+Add Image here
+
+### Let's try to use two other clustering algorithms to compare 
 
 
 
