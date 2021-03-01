@@ -78,7 +78,7 @@ return db.labels_.tolist()
 ![](https://raw.githubusercontent.com/tableau/datadev-hackathon/master/analytics-extensions/Screen%20Shot%202021-03-01%20at%2011.42.23%20AM.png)
 
 ### Use two other clustering algorithms to compare 
-In this section, we are using [OPTIC](https://scikit-learn.org/stable/modules/clustering.html#optics) and [K-mean}(https://scikit-learn.org/stable/modules/clustering.html#k-means) clustering algorithms.
+In this section, we are using [OPTIC](https://scikit-learn.org/stable/modules/clustering.html#optics) and [K-mean](https://scikit-learn.org/stable/modules/clustering.html#k-means) clustering algorithms.
 
 1. Create a new calculated field.
 2. Copy/Paste this script for OPTIC clustering.
