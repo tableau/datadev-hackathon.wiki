@@ -35,7 +35,7 @@ Password | `[insert-your-PASSWORD]`
 
 8. Click Save
 
-Insert Image here
+![](https://raw.githubusercontent.com/tableau/datadev-hackathon/master/analytics-extensions/Screen%20Shot%202021-03-01%20at%2012.32.31%20PM.png)
 
 ### Apply Affinity Propagation clustering algorithm to cluster the regions based on the similarity of average temperature 
 Now that we have set up our Tableau Online Site to use the TabPy Server that we deployed on Heroku, it is time for us to use it.
