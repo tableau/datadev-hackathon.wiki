@@ -40,18 +40,19 @@ Insert Image here
 ### Insert Title
 Now that we have set up our Tableau Online Site to use the TabPy Server that we deployed on Heroku, it is time for us to use it.
 1. Download the dataset here
-2. (Connect to the data)[https://help.tableau.com/current/online/en-us/creator_connect.htm]
+2. [Connect to the data](https://help.tableau.com/current/online/en-us/creator_connect.htm)
    a. [Log in](https://sso.online.tableau.com/) to your Tableau Online Developer Site.
    b. Open the Connect to the Data page. you can open this page two ways:
       Home > New > Workbook
       Explore > New > Workbook
    c. Select the tab "Files"
-3. In this new workbook, create a new (Calculated Field)[https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_create.htm]
-4. Use the function (**SCRIPT_INT**)[https://help.tableau.com/current/pro/desktop/en-us/r_connection_manage.htm#script-functions-for-expressions]
+3. In this new workbook, create a new [Calculated Field](https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_create.htm)
+4. Use the function [**SCRIPT_INT**](https://help.tableau.com/current/pro/desktop/en-us/r_connection_manage.htm#script-functions-for-expressions)
 
 _Tableau can pass code to TabPy through four different functions: SCRIPT_INT, SCRIPT_REAL, SCRIPT_STR and SCRIPT_BOOL to accommodate the different return types._
 
-5. 
+5. We are now going to apply the [Affinity Propagation clustering algorithm](https://scikit-learn.org/stable/modules/clustering.html#affinity-propagation) to cluster the regions based on similarity temperature for months of the year.
+
 
 
 
