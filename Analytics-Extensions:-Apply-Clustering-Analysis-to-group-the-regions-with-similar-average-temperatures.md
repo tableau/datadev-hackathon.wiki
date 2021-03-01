@@ -11,7 +11,7 @@ For this tutorial, you are going to apply some advanced analytics techniques suc
 3. Click the "Deploy to Heroku" button.
 4. Configure the new TabPy server by setting environment variables. Be sure to remember all the information that you are entering: App name, PASSWORD, and USERNAME.
 
-Insert Image here
+![](https://raw.githubusercontent.com/tableau/datadev-hackathon/master/analytics-extensions/Screen%20Shot%202021-03-01%20at%209.58.31%20AM.png)
 
 ### Configure Tableau Online
 All the instructions can be found [here](https://help.tableau.com/current/online/en-gb/config_r_tabpy_tol.htm)
