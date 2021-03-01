@@ -120,6 +120,7 @@ return db.labels_.tolist()
 
 4. Try the two other clustering algorithms by adding the calculation to color to see which results are closer to the actual result. 
 
+![](https://raw.githubusercontent.com/AmirMK/Clustering-Challenge/main/France%20Climate%20Zones.png)
 
 ### Bonus: Compare the three methods
 Take advantage of dynamic parameters in Tableau to be able to dynamically iterate over different clustering methods and compare it with the actual result in the same dashboard.
