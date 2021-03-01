@@ -40,7 +40,7 @@ Password | `[insert-your-PASSWORD]`
 
 ### Apply Affinity Propagation clustering algorithm to cluster the regions based on the similarity of average temperature 
 Now that we have set up our Tableau Online Site to use the TabPy Server that we deployed on Heroku, it is time for us to use it.
-1. Download the dataset here
+1. Download the dataset [here](https://github.com/AmirMK/Clustering-Challenge/blob/main/Clustring%20Data.csv)
 2. [Connect to the data](https://help.tableau.com/current/online/en-us/creator_connect.htm)
    a. [Log in](https://sso.online.tableau.com/) to your Tableau Online Developer Site.
    b. Open the Connect to the Data page. you can open this page two ways:
