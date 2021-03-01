@@ -118,7 +118,6 @@ return db.labels_.tolist()
 )
 ```
 
-INSERT IMAGE
 4. Try the two other clustering algorithms by adding the calculation to color to see which results are closer to the actual result. 
 
 
