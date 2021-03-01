@@ -71,11 +71,11 @@ return db.labels_.tolist()
 ```
 7. Add the cluster as color on the map: Drag and drop the calculated field that you created at the previous step on colors. You may not see any change in the map as all regions are grouped together which is a surprise.
 
-Add Image
+![](https://raw.githubusercontent.com/tableau/datadev-hackathon/master/analytics-extensions/Screen%20Shot%202021-03-01%20at%2011.42.15%20AM.png)
 
 8. Edit the way that your calculation is computed. Click on your calculated field that is on Colors, and select "Compute Using", and "Regions". SCRIPT_X is a table calculation and as the result, you need to adjust the dimensions. You can learn more about table calculation dimensions [here](https://www.tableau.com/about/blog/2018/8/working-external-services-tableau-tabpy-r-matlab-93351).
 
-Add Image here
+![](https://raw.githubusercontent.com/tableau/datadev-hackathon/master/analytics-extensions/Screen%20Shot%202021-03-01%20at%2011.42.23%20AM.png)
 
 ### Use two other clustering algorithms to compare 
 In this section, we are using [OPTIC](https://scikit-learn.org/stable/modules/clustering.html#optics) and [K-mean}(https://scikit-learn.org/stable/modules/clustering.html#k-means) clustering algorithms.
