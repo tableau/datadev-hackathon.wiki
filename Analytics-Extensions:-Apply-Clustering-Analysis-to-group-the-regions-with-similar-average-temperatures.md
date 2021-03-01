@@ -82,7 +82,41 @@ In this section, we are using [OPTIC](https://scikit-learn.org/stable/modules/cl
 
 1. Create a new calculated field.
 2. Copy/Paste this script for OPTIC clustering.
+```
+SCRIPT_INT(
+"
+import numpy as np
+from sklearn.cluster import OPTICS
+
+X = np.column_stack([_arg1, _arg2, _arg3, _arg4, _arg5, _arg6, _arg7, _arg8, _arg9, _arg10, _arg11, _arg12])
+
+db = OPTICS().fit(X)
+
+return db.labels_.tolist()
+
+",SUM([April]),SUM([August]),SUM([December]),SUM([February]),SUM([January]),SUM([July]),SUM([June]),SUM([March]),SUM([May]),SUM([November]),SUM([October]),SUM([September])
+
+
+)
+```
 3. Create another calculated field for k-mean clustering. For k-mean clustering you can specify the number of clusters, we are going to set it to 5.
+```
+SCRIPT_INT(
+"
+import numpy as np
+from sklearn.cluster import KMeans
+
+X = np.column_stack([_arg1, _arg2, _arg3, _arg4, _arg5, _arg6, _arg7, _arg8, _arg9, _arg10, _arg11, _arg12])
+
+db = KMeans(n_clusters=5).fit(X)
+
+return db.labels_.tolist()
+
+",SUM([April]),SUM([August]),SUM([December]),SUM([February]),SUM([January]),SUM([July]),SUM([June]),SUM([March]),SUM([May]),SUM([November]),SUM([October]),SUM([September])
+
+
+)
+```
 
 INSERT IMAGE
 4. Try the two other clustering algorithms by adding the calculation to color to see which results are closer to the actual result. 
