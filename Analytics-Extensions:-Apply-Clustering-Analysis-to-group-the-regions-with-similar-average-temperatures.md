@@ -22,6 +22,7 @@ All the instructions can be found [here](https://help.tableau.com/current/online
 5. Click Create new connection.
 6. Select "TabPy" for connection type
 7. In Analytics Extension Connection, enter the configuration settings for your analytics service:
+
 Setting | Current Value
 --- | ---
 Connection Name | `[insert-your-connection-name]`
@@ -31,6 +32,7 @@ Port | `443`
 Sign in with username and password | `Check`
 Username | `[insert-your-USERNAME]`
 Password | `[insert-your-PASSWORD]`
+
 8. Click Save
 
 Insert Image here
