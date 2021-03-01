@@ -54,7 +54,8 @@ Now that we have set up our Tableau Online Site to use the TabPy Server that we 
 
 6. We are now going to apply the [Affinity Propagation clustering algorithm](https://scikit-learn.org/stable/modules/clustering.html#affinity-propagation) to cluster the regions based on similarity temperature for months of the year.
 You can copy/paste the script below
-```SCRIPT_INT(
+```
+SCRIPT_INT(
 "
 import numpy as np
 from sklearn.cluster import AffinityPropagation
@@ -66,7 +67,8 @@ db = AffinityPropagation().fit(X)
 return db.labels_.tolist()
 
 ",SUM([April]),SUM([August]),SUM([December]),SUM([February]),SUM([January]),SUM([July]),SUM([June]),SUM([March]),SUM([May]),SUM([November]),SUM([October]),SUM([September])
-)```
+)
+```
 7. Add the cluster as color on the map: Drag and drop the calculated field that you created at the previous step on colors. You may not see any change in the map as all regions are grouped together which is a surprise.
 
 Add Image
