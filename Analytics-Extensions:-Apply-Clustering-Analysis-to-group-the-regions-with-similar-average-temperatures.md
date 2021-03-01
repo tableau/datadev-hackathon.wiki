@@ -61,7 +61,21 @@ Add Image
 
 Add Image here
 
-### Let's try to use two other clustering algorithms to compare 
+### Use two other clustering algorithms to compare 
+In this section, we are using [OPTIC](https://scikit-learn.org/stable/modules/clustering.html#optics) and [K-mean}(https://scikit-learn.org/stable/modules/clustering.html#k-means) clustering algorithms.
+
+1. Create a new calculated field.
+2. Copy/Paste this script for OPTIC clustering.
+3. Create another calculated field for k-mean clustering. For k-mean clustering you can specify the number of clusters, we are going to set it to 5.
+
+INSERT IMAGE
+4. Try the two other clustering algorithms by adding the calculation to color to see which results are closer to the actual result. 
+
+
+### Bonus: Compare the three methods
+Take advantage of dynamic parameters in Tableau to be able to dynamically iterate over different clustering methods and compare it with the actual result in the same dashboard.
+
+
 
 
 
