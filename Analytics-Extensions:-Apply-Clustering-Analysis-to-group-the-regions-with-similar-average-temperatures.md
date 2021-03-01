@@ -77,8 +77,8 @@ return db.labels_.tolist()
 
 ![](https://raw.githubusercontent.com/tableau/datadev-hackathon/master/analytics-extensions/Screen%20Shot%202021-03-01%20at%2011.42.23%20AM.png)
 
-### Use two other clustering algorithms to compare 
-In this section, we are using [OPTIC](https://scikit-learn.org/stable/modules/clustering.html#optics) and [K-mean](https://scikit-learn.org/stable/modules/clustering.html#k-means) clustering algorithms.
+### Use two other clustering algorithms to compare with the climate zones of France
+In this section, we are using [OPTIC](https://scikit-learn.org/stable/modules/clustering.html#optics) and [K-mean](https://scikit-learn.org/stable/modules/clustering.html#k-means) clustering algorithms. The goal is to compare the results of the three clustering algorithms against the climate zones of France. You can find the climate zones of France [here](https://raw.githubusercontent.com/AmirMK/Clustering-Challenge/main/France%20Climate%20Zones.png).
 
 1. Create a new calculated field.
 2. Copy/Paste this script for OPTIC clustering.
