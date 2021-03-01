@@ -1,6 +1,7 @@
 **API**: TabPy \
 **Difficulty**: ⚫⚫⚪⚪\
 **Requirements**:[Heroku (Free)](https://signup.heroku.com/), [Free Developer Site](https://developer.tableau.com)
+**Co-author**:[Amir Meimand](https://github.com/AmirMK)
 
 In this mini-project, we will show you how to set the TabPy integration on Tableau Online and how to use it. [TabPy](https://github.com/tableau/TabPy) (the Tableau Python Server) is an Analytics Extension implementation that expands Tableau's capabilities by allowing users to execute Python scripts and saved functions via Tableau's table calculations.
 For this tutorial, you are going to apply some advanced analytics techniques such as [clustering algorithms](https://en.wikipedia.org/wiki/Cluster_analysis) to group the regions with similar average temperatures over time together. 
