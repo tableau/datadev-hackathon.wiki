@@ -21,4 +21,10 @@ Welcome to the #DataDev Hackathon Guide, a place to find tools to help you get s
 **Difficulty**: ⚫⚫⚪⚪\
 **Requirements**: [Postman (Free)](https://www.getpostman.com/), [Free Developer Site](https://developer.tableau.com), [Glitch Account (Free)](https://glitch.com/)
 
+### [Apply Clustering Analysis to group the regions with similar average temperatures](https://github.com/tableau/datadev-hackathon/wiki/Analytics-Extensions:-Apply-Clustering-Analysis-to-group-the-regions-with-similar-average-temperatures)
+**API**: TabPy \
+**Difficulty**: ⚫⚫⚪⚪\
+**Requirements**:[Heroku (Free)](https://signup.heroku.com/), [Free Developer Site](https://developer.tableau.com)\
+
+
 ![](https://devplat-hit-counter.herokuapp.com/counter.png?flag=mini_project_home)
